@@ -1,0 +1,11 @@
+{
+    "name": "Kali Linux Cloud",
+    "image": "kalilinux/kali-rolling:latest",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-azuretools.vscode-docker"
+            ]
+        }
+    }
+}
